@@ -50,23 +50,26 @@ async function loadProfile() {
   return { ...user, contributions, reviews };
 }
 
+// GitHub answers 202 while it is still counting, so every repository is asked once per round.
 // Returns null when any repository has no answer, so the card never shows a partial total.
 async function loadLinesChanged(repos) {
   let total = 0;
-  for (const { nameWithOwner } of repos) {
-    let stats = null;
-    for (let attempt = 0; attempt < 8 && !stats; attempt++) {
-      const res = await fetch(`https://api.github.com/repos/${nameWithOwner}/stats/contributors`, { headers });
-      if (res.status === 200) stats = await res.json();
-      else if (res.status === 204) stats = [];
-      else if (res.status === 202) await new Promise((r) => setTimeout(r, 4000)); // GitHub is still counting
-      else break;
+  let waiting = repos.map((r) => r.nameWithOwner);
+  for (let round = 0; round < 8 && waiting.length; round++) {
+    if (round) await new Promise((r) => setTimeout(r, 10000));
+    const answers = await Promise.all(waiting.map(async (name) => {
+      const res = await fetch(`https://api.github.com/repos/${name}/stats/contributors`, { headers });
+      if (res.status === 204) return { name, stats: [] };
+      return { name, stats: res.status === 200 ? await res.json() : null };
+    }));
+    waiting = answers.filter((a) => !a.stats).map((a) => a.name);
+    for (const { stats } of answers) {
+      const mine = stats?.find((s) => s.author?.login?.toLowerCase() === LOGIN.toLowerCase());
+      for (const week of mine?.weeks ?? []) total += week.a + week.d;
     }
-    if (!stats) { console.warn(`No line counts for ${nameWithOwner}`); return null; }
-    const mine = stats.find((s) => s.author?.login?.toLowerCase() === LOGIN.toLowerCase());
-    for (const week of mine?.weeks ?? []) total += week.a + week.d;
   }
-  return total;
+  if (waiting.length) console.log(`::warning::No line counts for ${waiting.join(", ")}`);
+  return waiting.length ? null : total;
 }
 
 const themes = {
