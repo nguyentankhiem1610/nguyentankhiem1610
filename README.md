@@ -1,13 +1,54 @@
-<div align="center">
-<h1 align="center">Hi 👋, I'm Khiêm</h1>
-<h3 align="center">🚀 IT Student | Web Developer</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bot-dark.svg">
+  <img src="assets/bot-light.svg" alt="Nguyễn Tấn Khiêm, IT student at UEH University and web developer. A small pixel robot runs back and forth." width="860">
+</picture>
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&center=true&width=435&lines=Hello+World!+I'm+NuTan+KIT;IT+in+UEH+University)
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=F75C7E&center=true&vCenter=true&lines=Welcome+to+my+GitHub!;I+love+coding+and+building+projects;Future+Fullstack+Developer" />
+<p>
+  <img src="https://komarev.com/ghpvc/?username=nguyentankhiem1610&label=Views&color=f0517a&style=flat-square" alt="Profile views">
+  <img src="https://img.shields.io/badge/Location-Vietnam-f0517a?style=flat-square" alt="Location: Vietnam">
+  <a href="https://khiem-profile.vercel.app"><img src="https://img.shields.io/badge/Website-khiem--profile-f0517a?style=flat-square" alt="Website: khiem-profile.vercel.app"></a>
 </p>
 
-![snake gif](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.gif)
+<a href="https://gitranks.com/profile/nguyentankhiem1610"><img align="left" src="https://gitranks.com/badge/user/nguyentankhiem1610/profile-card.svg" alt="nguyentankhiem1610 on GitRanks"></a>
 
-</div>
+<a href="https://gitranks.com/profile/nguyentankhiem1610/country"><img src="https://gitranks.com/badge/user/nguyentankhiem1610/rank.svg?scope=country" alt="Stars rank in Vietnam"></a><br>
+<a href="https://gitranks.com/profile/nguyentankhiem1610"><img src="https://gitranks.com/badge/user/nguyentankhiem1610/language-rank.svg" alt="Top language rank"></a><br>
+<a href="https://gitranks.com/profile/nguyentankhiem1610"><img src="https://gitranks.com/badge/user/nguyentankhiem1610/tier.svg?extra=level" alt="GitRanks tier"></a><br>
+<a href="https://gitranks.com/profile/nguyentankhiem1610"><img src="https://gitranks.com/badge/user/nguyentankhiem1610/rank.svg?by=contributions" alt="Contributions rank"></a><br>
+<a href="https://gitranks.com/profile/nguyentankhiem1610"><img src="https://gitranks.com/badge/user/nguyentankhiem1610/rank.svg?by=followers" alt="Followers rank"></a>
+
+<br clear="both">
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nguyentankhiem1610/nguyentankhiem1610/output/overview-dark.svg">
+    <img src="https://raw.githubusercontent.com/nguyentankhiem1610/nguyentankhiem1610/output/overview-light.svg" alt="GitHub statistics" width="415">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nguyentankhiem1610/nguyentankhiem1610/output/languages-dark.svg">
+    <img src="https://raw.githubusercontent.com/nguyentankhiem1610/nguyentankhiem1610/output/languages-light.svg" alt="Languages used, by file size" width="415">
+  </picture>
+</p>
+
+<details>
+<summary>More stuff about me</summary>
+
+<br>
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nguyentankhiem1610/nguyentankhiem1610/output/activity-dark.svg">
+    <img src="https://raw.githubusercontent.com/nguyentankhiem1610/nguyentankhiem1610/output/activity-light.svg" alt="Pull requests and discussions" width="415">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nguyentankhiem1610/nguyentankhiem1610/output/all-languages-dark.svg">
+    <img src="https://raw.githubusercontent.com/nguyentankhiem1610/nguyentankhiem1610/output/all-languages-light.svg" alt="All languages" width="415">
+  </picture>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nguyentankhiem1610/nguyentankhiem1610/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/nguyentankhiem1610/nguyentankhiem1610/output/snake-light.svg" alt="A snake eating the contribution graph" width="860">
+</picture>
+
+</details>
