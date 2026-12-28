@@ -94,7 +94,7 @@ ${keys}
 ${cells}
 ${bubble("sr", W - BOT - 116, `M${W - BOT - 13} 131l8 6-8 6z`, SAY_RIGHT, c)}
 ${bubble("sl", BOT + 12, `M${BOT + 13} 131l-8 6 8 6z`, SAY_LEFT, c)}
-<g transform="translate(0 ${GROUND - 17 * PX})"><g class="run"><g class="turn">
+<g transform="translate(0 ${GROUND - 17 * PX})"><g class="run" shape-rendering="crispEdges"><g class="turn">
 <g class="bob">${pixels(body, 0, c)}<g class="eyes">${pixels(body, 0, c, "e")}</g></g>
 <g class="a">${pixels(legsA, 14, c)}</g><g class="b">${pixels(legsB, 14, c)}</g>
 </g></g></g>
