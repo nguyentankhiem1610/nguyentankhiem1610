@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 415 224" width="415" height="224" role="img" aria-label="GitHub statistics">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}</style>
+<rect x=".5" y=".5" width="414" height="223" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="22" y="36" fill="#cf3a62" style="font-size:16px;font-weight:600">GitHub statistics</text>
+<text x="22" y="68" fill="#59636e">Stars</text><text x="393" y="68" text-anchor="end" fill="#1f2328" style="font-weight:600;font-variant-numeric:tabular-nums">45</text>
+<text x="22" y="95" fill="#59636e">Forks</text><text x="393" y="95" text-anchor="end" fill="#1f2328" style="font-weight:600;font-variant-numeric:tabular-nums">3</text>
+<text x="22" y="122" fill="#59636e">All-time contributions</text><text x="393" y="122" text-anchor="end" fill="#1f2328" style="font-weight:600;font-variant-numeric:tabular-nums">610</text>
+<text x="22" y="149" fill="#59636e">Lines of code changed</text><text x="393" y="149" text-anchor="end" fill="#1f2328" style="font-weight:600;font-variant-numeric:tabular-nums">6,914,324</text>
+<text x="22" y="176" fill="#59636e">Public repositories</text><text x="393" y="176" text-anchor="end" fill="#1f2328" style="font-weight:600;font-variant-numeric:tabular-nums">54</text>
+<text x="22" y="203" fill="#59636e">Repositories with contributions</text><text x="393" y="203" text-anchor="end" fill="#1f2328" style="font-weight:600;font-variant-numeric:tabular-nums">35</text>
+</svg>
